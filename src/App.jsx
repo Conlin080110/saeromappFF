@@ -1,0 +1,1 @@
+export default function App(){return <div>새롬고 앱 최종본</div>}
